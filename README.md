@@ -113,6 +113,13 @@ If Windows SmartScreen is displayed:
 
 After the first execution, Windows will remember your choice.
 
+## Smart APP Control (Windows - 11)
+"Windows 11 includes an additional layer of protection against very new or unsigned applications. Since Scanbus-BR is frequently updated, "Smart App Control" may block the use of Scanbus-BR. Below, you will find a guide (in English) on how to disable this feature."
+
+<p align="center">
+<img src="https://github.com/ortegahernandes/ScanBus-BR-Simulator-Modbus/blob/main/Imagens/smartapp.png">
+</p>
+
 ---
 
 # Linux Users
